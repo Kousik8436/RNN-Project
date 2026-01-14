@@ -66,16 +66,39 @@ pip install -r requirements.txt
    ```bash
    pip install -r requirements.txt
    ```
-3. Run the training script:
+3. Run the Streamlit app:
+   ```bash
+   streamlit run app.py
+   ```
+   Or run the training script directly:
    ```bash
    python RNNProject.py
    ```
 
 ## Usage
 
-### Training the Model
+### Option 1: Streamlit Web App (Recommended)
 
-```python
+Run the interactive web application:
+
+```bash
+streamlit run app.py
+```
+
+The Streamlit app provides:
+- **Home Page**: Project overview and information
+- **Train Model**: Interactive model training with customizable hyperparameters
+- **Predict Sentiment**: Real-time sentiment analysis for custom movie reviews
+
+Features:
+- Visual training progress and metrics
+- Interactive prediction interface
+- Sample reviews to test
+- Real-time confidence scores
+
+### Option 2: Command Line Training
+
+```bash
 python RNNProject.py
 ```
 
@@ -118,6 +141,7 @@ These visualizations help monitor model performance and detect overfitting.
 ```
 RNN/
 │
+├── app.py                    # Streamlit web application
 ├── RNNProject.py              # Main training script
 ├── requirements.txt           # Project dependencies
 ├── Simple_rnn_imdb_model.h5  # Saved trained model
